@@ -166,7 +166,7 @@ During the development of this project, the following challenges were addressed:
 
 The integrated Tableau dashboard combines multiple visualizations into a single interactive interface, allowing users to explore relationships between academic pressure, financial stress, sleep duration, study satisfaction, and study hours.
 
-![Dashboard Overview](https://github.com/Sameer0166/Student-Depression-Analysis-Tableau/blob/main/Page%205.png)
+![Dashboard Overview](https://github.com/akanksha895/Student-Depression-Analysis-Tableau/blob/main/Page%201.png)
 
 ---
 
@@ -174,7 +174,7 @@ The integrated Tableau dashboard combines multiple visualizations into a single 
 
 This visualization shows the distribution of students across different academic pressure levels, helping identify how academic workload is spread among the surveyed students.
 
-![Academic Pressure Analysis](https://github.com/Sameer0166/Student-Depression-Analysis-Tableau/blob/main/Page%201.png)
+![Academic Pressure Analysis](https://github.com/akanksha895/Student-Depression-Analysis-Tableau/blob/main/Page%202.png)
 
 ---
 
@@ -182,7 +182,7 @@ This visualization shows the distribution of students across different academic 
 
 This chart highlights the number of students experiencing different levels of financial stress, providing insights into financial challenges faced by students.
 
-![Financial Stress Analysis](https://github.com/Sameer0166/Student-Depression-Analysis-Tableau/blob/main/Page%202.png)
+![Financial Stress Analysis](https://github.com/akanksha895/Student-Depression-Analysis-Tableau/blob/main/Page%203.png)
 
 ---
 
@@ -190,7 +190,7 @@ This chart highlights the number of students experiencing different levels of fi
 
 This visualization compares various sleep duration categories and their corresponding student counts, allowing quick analysis of students' sleeping habits.
 
-![Sleep Duration Analysis](https://github.com/Sameer0166/Student-Depression-Analysis-Tableau/blob/main/Page%203.png)
+![Sleep Duration Analysis](https://github.com/akanksha895/Student-Depression-Analysis-Tableau/blob/main/Page%204.png)
 
 ---
 
@@ -198,7 +198,7 @@ This visualization compares various sleep duration categories and their correspo
 
 This area chart displays how student counts vary across different study hour ranges, helping understand study behavior and workload distribution.
 
-![Study Hours Analysis](https://github.com/Sameer0166/Student-Depression-Analysis-Tableau/blob/main/Page%204.png)
+![Study Hours Analysis](https://github.com/akanksha895/Student-Depression-Analysis-Tableau/blob/main/Page%205.png)
 
 ---
 
@@ -206,7 +206,7 @@ This area chart displays how student counts vary across different study hour ran
 
 This bar chart illustrates student satisfaction levels and the number of students in each category, providing an overview of overall academic satisfaction.
 
-![Study Satisfaction Analysis](https://github.com/Sameer0166/Student-Depression-Analysis-Tableau/blob/main/Page%206.png)
+![Study Satisfaction Analysis](https://github.com/akanksha895/Student-Depression-Analysis-Tableau/blob/main/Page%206.png)
 
 ---
 
@@ -239,13 +239,13 @@ Potential enhancements include:
 
 ## Author
 
-**MOHD SAMEER PASHA**
+**CHELIKA AKANKSHA**
 
 B.Tech Computer Science & Engineering
 
 Aspiring Data Analyst | Tableau & Power BI Developer
 
-GitHub: https://github.com/Sameer0166
+GitHub: https://github.com/akanksha895
 
 ---
 
